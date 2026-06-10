@@ -1,0 +1,156 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/components/QuestionCard/index.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.question-card {
+  padding-top: 8rpx;
+}
+
+.pill {
+  display: inline-flex;
+  padding: 8rpx 16rpx;
+  border-radius: 12rpx;
+  background: #eaf2ff;
+  color: #2f7df6;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.progress {
+  display: block;
+  margin-top: 28rpx;
+  color: #5b6575;
+  font-size: 26rpx;
+}
+
+.stem {
+  margin: 16rpx 0 36rpx;
+  color: #111827;
+  font-size: 32rpx;
+  font-weight: 700;
+  line-height: 1.65;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 36rpx;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 24rpx;
+  color: #1f2937;
+  font-size: 28rpx;
+  line-height: 1.55;
+}
+
+.option-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48rpx;
+  height: 48rpx;
+  flex: 0 0 48rpx;
+  border: 2rpx solid #cdd6e3;
+  border-radius: 50%;
+  color: #6b7280;
+  font-size: 26rpx;
+}
+
+.option.selected .option-key {
+  border-color: #2f7df6;
+  background: #eaf2ff;
+  color: #2f7df6;
+  font-weight: 700;
+}
+
+.answer-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 68rpx;
+  padding: 36rpx;
+  border-radius: 24rpx;
+  background: #fff;
+  box-shadow: 0 20rpx 56rpx rgba(30, 64, 175, 0.07);
+}
+
+.answer-col {
+  display: flex;
+  gap: 28rpx;
+  align-items: center;
+}
+
+.answer-label {
+  color: #8b95a5;
+  font-size: 26rpx;
+}
+
+.answer-value {
+  color: #f43f5e;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.analysis {
+  margin-top: 28rpx;
+  padding: 28rpx;
+  border-radius: 20rpx;
+  font-size: 26rpx;
+  line-height: 1.7;
+}
+
+.analysis-title {
+  display: block;
+  margin-bottom: 12rpx;
+  font-weight: 800;
+}
+
+.official {
+  background: #f8fafc;
+  color: #334155;
+}
+
+.ai {
+  border: 2rpx dashed #93c5fd;
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/pages/practice/index.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.practice-actions {
+  position: fixed;
+  right: 36rpx;
+  bottom: 36rpx;
+  left: 36rpx;
+  display: grid;
+  grid-template-columns: 88rpx 88rpx 108rpx 1fr 1fr;
+  align-items: center;
+  gap: 20rpx;
+  padding-top: 20rpx;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.practice-actions view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #111827;
+  font-size: 22rpx;
+}
+
+.action-icon {
+  font-size: 36rpx;
+}
+
+.next-btn {
+  height: 88rpx;
+  border-radius: 44rpx;
+  background: #2f7df6;
+  color: #fff;
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 88rpx;
+  text-align: center;
+}

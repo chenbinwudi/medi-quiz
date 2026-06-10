@@ -1,0 +1,94 @@
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/app.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************/
+page {
+  min-height: 100%;
+  background: #f7f9fc;
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+}
+
+view,
+text,
+button,
+input {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 0 36rpx 184rpx;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f9fc 48%, #ffffff 100%);
+}
+
+.status-space {
+  height: 84rpx;
+}
+
+.nav-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84rpx;
+  font-size: 38rpx;
+  font-weight: 700;
+  color: #111827;
+}
+
+.back {
+  width: 60rpx;
+  font-size: 48rpx;
+  font-weight: 300;
+}
+
+.muted {
+  color: #8b95a5;
+}
+
+.blue {
+  color: #2f7df6;
+}
+
+.card {
+  border-radius: 24rpx;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 20rpx 56rpx rgba(30, 64, 175, 0.07);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 44rpx 4rpx 24rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.more {
+  color: #9aa3b2;
+  font-size: 24rpx;
+  font-weight: 400;
+}
+
+.primary-btn {
+  height: 96rpx;
+  border-radius: 20rpx;
+  background: linear-gradient(135deg, #2f7df6, #2367eb);
+  color: #fff;
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 96rpx;
+  text-align: center;
+  box-shadow: 0 20rpx 40rpx rgba(47, 125, 246, 0.24);
+}
+
+.ghost-btn {
+  height: 88rpx;
+  border: 2rpx solid #e3e8f0;
+  border-radius: 20rpx;
+  color: #1f2937;
+  font-size: 28rpx;
+  line-height: 88rpx;
+  text-align: center;
+  background: #fff;
+}

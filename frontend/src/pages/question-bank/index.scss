@@ -1,0 +1,99 @@
+.bank-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.bank-title {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.exam-name {
+  color: #111827;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 24px 0 18px;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tabs text {
+  padding-bottom: 10px;
+}
+
+.tabs .active {
+  color: #2f7df6;
+  border-bottom: 3px solid #2f7df6;
+}
+
+.progress-card {
+  padding: 18px;
+  color: #8b95a5;
+  font-size: 12px;
+}
+
+.progress-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.green {
+  color: #35c987;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.bar {
+  height: 6px;
+  border-radius: 8px;
+  background: #edf1f6;
+}
+
+.bar-inner {
+  width: 35%;
+  height: 100%;
+  border-radius: 8px;
+  background: #35c987;
+}
+
+.subject-row {
+  display: grid;
+  grid-template-columns: 26px 1fr 70px 42px;
+  align-items: center;
+  min-height: 54px;
+  border-bottom: 1px solid #f0f3f8;
+  font-size: 14px;
+}
+
+.plus {
+  color: #2f7df6;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.subject-name {
+  color: #111827;
+  font-weight: 700;
+}
+
+.subject-count {
+  color: #6b7280;
+  font-size: 12px;
+  text-align: right;
+}
+
+.subject-percent {
+  color: #35c987;
+  font-size: 12px;
+  text-align: right;
+}

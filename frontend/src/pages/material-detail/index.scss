@@ -1,0 +1,98 @@
+.detail-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+  padding: 18px;
+}
+
+.big-file {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 68px;
+  border-radius: 8px 18px 8px 8px;
+  background: linear-gradient(135deg, #ff6464, #f04444);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.detail-info {
+  flex: 1;
+}
+
+.detail-title {
+  display: block;
+  color: #111827;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.detail-meta {
+  display: block;
+  margin-top: 6px;
+  color: #9aa3b2;
+  font-size: 12px;
+}
+
+.fav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #2f7df6;
+  font-size: 12px;
+}
+
+.detail-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 24px 0 18px;
+  text-align: center;
+  color: #111827;
+  font-size: 14px;
+}
+
+.detail-tabs .active {
+  color: #2f7df6;
+  font-weight: 800;
+}
+
+.intro-title {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.intro-text {
+  display: block;
+  margin-bottom: 22px;
+  color: #374151;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  min-height: 38px;
+  color: #111827;
+  font-size: 14px;
+}
+
+.kv text:first-child {
+  color: #9aa3b2;
+}
+
+.detail-actions {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 12px;
+}

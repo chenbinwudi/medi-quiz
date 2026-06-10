@@ -1,0 +1,117 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/pages/profile/index.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.user-card {
+  display: grid;
+  grid-template-columns: 108rpx 1fr 40rpx;
+  align-items: center;
+  margin-top: 40rpx;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96rpx;
+  height: 96rpx;
+  border-radius: 50%;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.user-name {
+  display: block;
+  color: #111827;
+  font-size: 32rpx;
+  font-weight: 800;
+}
+
+.user-id {
+  display: block;
+  margin-top: 10rpx;
+  color: #9aa3b2;
+  font-size: 24rpx;
+}
+
+.vip-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 144rpx;
+  margin-top: 48rpx;
+  padding: 32rpx;
+  border-radius: 20rpx;
+  background: linear-gradient(135deg, #171717, #303030);
+  color: #fff;
+}
+
+.vip-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.vip-sub {
+  display: block;
+  margin-top: 10rpx;
+  color: #d4d4d4;
+  font-size: 24rpx;
+}
+
+.vip-btn {
+  padding: 14rpx 28rpx;
+  border-radius: 32rpx;
+  background: #ffe2ae;
+  color: #6b3f00;
+  font-size: 24rpx;
+  font-weight: 800;
+}
+
+.mine-title {
+  display: block;
+  margin: 48rpx 0 28rpx;
+  color: #111827;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+
+.study-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-bottom: 40rpx;
+  text-align: center;
+  color: #111827;
+  font-size: 24rpx;
+}
+
+.study-grid view {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  align-items: center;
+}
+
+.study-icon {
+  color: #2f7df6;
+  font-size: 44rpx;
+}
+
+.menu-card {
+  border-radius: 24rpx;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 20rpx 56rpx rgba(30, 64, 175, 0.06);
+}
+
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  min-height: 104rpx;
+  padding: 0 32rpx;
+  border-bottom: 2rpx solid #f1f4f8;
+  color: #111827;
+  font-size: 28rpx;
+  line-height: 104rpx;
+}

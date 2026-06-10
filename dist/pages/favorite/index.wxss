@@ -1,0 +1,69 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/pages/favorite/index.scss ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.filter-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 24rpx 0 40rpx;
+  color: #6b7280;
+  font-size: 26rpx;
+  text-align: center;
+}
+
+.filter-active {
+  justify-self: start;
+  padding: 14rpx 24rpx;
+  border-radius: 32rpx;
+  background: #eaf2ff;
+  color: #2f7df6;
+  font-weight: 700;
+}
+
+.total {
+  color: #374151;
+  font-size: 24rpx;
+}
+
+.list-card {
+  margin-top: 24rpx;
+  padding: 32rpx;
+  border-radius: 20rpx;
+  background: #fff;
+  box-shadow: 0 16rpx 44rpx rgba(15, 23, 42, 0.04);
+}
+
+.q-title {
+  display: block;
+  margin-top: 20rpx;
+  color: #111827;
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.q-meta {
+  display: block;
+  margin-top: 20rpx;
+  color: #9aa3b2;
+  font-size: 24rpx;
+}
+
+.list-foot {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 28rpx;
+  color: #9aa3b2;
+  font-size: 24rpx;
+}
+
+.danger {
+  color: #ff3b30;
+  font-weight: 800;
+}
+
+.fixed-btn {
+  position: fixed;
+  right: 36rpx;
+  bottom: 36rpx;
+  left: 36rpx;
+}

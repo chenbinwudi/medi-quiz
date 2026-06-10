@@ -1,0 +1,46 @@
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/components/PhoneShell/index.scss ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.nav-title .muted {
+  min-width: 60rpx;
+  text-align: right;
+  color: #111827;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+/*!*******************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/components/BottomTab/index.scss ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.bottom-tab {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 148rpx;
+  padding-top: 16rpx;
+  border-top: 2rpx solid #eef2f7;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 -16rpx 48rpx rgba(15, 23, 42, 0.04);
+}
+
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6rpx;
+  color: #8b95a5;
+  font-size: 22rpx;
+}
+
+.tab-icon {
+  font-size: 40rpx;
+  line-height: 44rpx;
+}
+
+.tab-item.active {
+  color: #2f7df6;
+  font-weight: 700;
+}

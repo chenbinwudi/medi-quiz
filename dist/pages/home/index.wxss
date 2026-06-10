@@ -1,0 +1,174 @@
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/pages/home/index.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 44rpx;
+  font-weight: 800;
+}
+
+.days {
+  color: #64748b;
+  font-size: 26rpx;
+}
+
+.search-row {
+  margin-top: 40rpx;
+}
+
+.search {
+  color: #1f2937;
+  font-size: 26rpx;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  min-height: 236rpx;
+  margin-top: 44rpx;
+  padding: 44rpx 36rpx;
+  border-radius: 24rpx;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ddecff 0%, #83b1ff 100%);
+}
+
+.hero-title {
+  display: block;
+  width: 340rpx;
+  color: #0f172a;
+  font-size: 40rpx;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.hero-tag {
+  display: inline-block;
+  margin-top: 20rpx;
+  padding: 10rpx 20rpx;
+  border-radius: 12rpx;
+  background: #2f7df6;
+  color: #fff;
+  font-size: 24rpx;
+}
+
+.paper-art {
+  position: relative;
+  width: 192rpx;
+  height: 192rpx;
+  border-radius: 16rpx;
+  background: rgba(255, 255, 255, 0.8);
+  transform: rotate(10deg);
+  box-shadow: 0 24rpx 48rpx rgba(47, 125, 246, 0.22);
+}
+
+.paper-line {
+  width: 116rpx;
+  height: 12rpx;
+  margin: 56rpx 0 0 40rpx;
+  border-radius: 12rpx;
+  background: #b9d0ff;
+}
+
+.paper-line.short {
+  width: 88rpx;
+  margin-top: 24rpx;
+}
+
+.pen {
+  position: absolute;
+  right: 36rpx;
+  bottom: -20rpx;
+  width: 18rpx;
+  height: 172rpx;
+  border-radius: 20rpx;
+  background: #3468e8;
+  transform: rotate(25deg);
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40rpx 16rpx;
+  margin-top: 56rpx;
+}
+
+.quick-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16rpx;
+  color: #111827;
+  font-size: 24rpx;
+}
+
+.quick-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 16rpx;
+  background: #eef4ff;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.today {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 40rpx 0;
+  text-align: center;
+  color: #8b95a5;
+  font-size: 24rpx;
+}
+
+.num {
+  display: block;
+  margin-bottom: 16rpx;
+  color: #111827;
+  font-size: 40rpx;
+  font-weight: 800;
+}
+
+.material-line {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 32rpx;
+}
+
+.file-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96rpx;
+  height: 112rpx;
+  border-radius: 12rpx 28rpx 12rpx 12rpx;
+  color: #fff;
+  font-size: 22rpx;
+  font-weight: 800;
+}
+
+.material-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.material-name {
+  display: block;
+  color: #111827;
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.material-meta,
+.learned {
+  color: #9aa3b2;
+  font-size: 24rpx;
+}

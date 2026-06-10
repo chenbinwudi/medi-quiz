@@ -1,0 +1,102 @@
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[1].oneOf[0].use[4]!./frontend/src/pages/question-bank/index.scss ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+.bank-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 36rpx;
+}
+
+.bank-title {
+  font-size: 44rpx;
+  font-weight: 800;
+}
+
+.exam-name {
+  color: #111827;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 48rpx 0 36rpx;
+  color: #111827;
+  font-size: 28rpx;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tabs text {
+  padding-bottom: 20rpx;
+}
+
+.tabs .active {
+  color: #2f7df6;
+  border-bottom: 6rpx solid #2f7df6;
+}
+
+.progress-card {
+  padding: 36rpx;
+  color: #8b95a5;
+  font-size: 24rpx;
+}
+
+.progress-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.green {
+  color: #35c987;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.bar {
+  height: 12rpx;
+  border-radius: 16rpx;
+  background: #edf1f6;
+}
+
+.bar-inner {
+  width: 35%;
+  height: 100%;
+  border-radius: 16rpx;
+  background: #35c987;
+}
+
+.subject-row {
+  display: grid;
+  grid-template-columns: 52rpx 1fr 140rpx 84rpx;
+  align-items: center;
+  min-height: 108rpx;
+  border-bottom: 2rpx solid #f0f3f8;
+  font-size: 28rpx;
+}
+
+.plus {
+  color: #2f7df6;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.subject-name {
+  color: #111827;
+  font-weight: 700;
+}
+
+.subject-count {
+  color: #6b7280;
+  font-size: 24rpx;
+  text-align: right;
+}
+
+.subject-percent {
+  color: #35c987;
+  font-size: 24rpx;
+  text-align: right;
+}

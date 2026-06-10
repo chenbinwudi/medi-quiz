@@ -1,0 +1,91 @@
+page {
+  min-height: 100%;
+  background: #f7f9fc;
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+}
+
+view,
+text,
+button,
+input {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 0 18px 92px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f9fc 48%, #ffffff 100%);
+}
+
+.status-space {
+  height: 42px;
+}
+
+.nav-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 42px;
+  font-size: 19px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.back {
+  width: 30px;
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.muted {
+  color: #8b95a5;
+}
+
+.blue {
+  color: #2f7df6;
+}
+
+.card {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 10px 28px rgba(30, 64, 175, 0.07);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 22px 2px 12px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.more {
+  color: #9aa3b2;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.primary-btn {
+  height: 48px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #2f7df6, #2367eb);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 48px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(47, 125, 246, 0.24);
+}
+
+.ghost-btn {
+  height: 44px;
+  border: 1px solid #e3e8f0;
+  border-radius: 10px;
+  color: #1f2937;
+  font-size: 14px;
+  line-height: 44px;
+  text-align: center;
+  background: #fff;
+}
